@@ -349,14 +349,24 @@ Historical phases describe delivered foundations, not full subsystem acceptance.
 
 ## 8. 1.0-Preview release gate
 
-**BLOCKED; clean full-audit streak 0/3.** Neither this rollover nor green Actions
-creates a new full clean audit round.
+**Rule changed 2026-12-22.** The maintainer replaced the "three clean audit rounds" condition. The recorded
+streak was 0/3 when 1.0.0 shipped. A stable release now needs all of these:
+
+1. No open critical or high finding in the scope the release claims.
+2. Every critical or high repair re-checked against its original finding by two different agents.
+3. A completed green CI run on the exact release commit.
+4. Four consecutive green weekly extended runs, including all seven stress profiles and the 16-vCPU lanes.
+5. Fourteen consecutive green nights of fuzzing.
+6. Signed release files, and release notes that list known limits.
+
+A waiver must be written in the release notes with its reason. Details and working rules are in the
+[future roadmap](future-roadmap-2026-12-22.md) §11. The table below is the earlier 1.0-Preview record, kept as history.
 
 | Requirement | Disposition |
 | --- | --- |
 | R186-4 / P0-A / D1-RES-HEAP-ADMISSION-REOPENED | Implemented and final remote verification complete for supported scope; strict guest/platform qualification remains pending |
 | R188 original review lineage | Full original-rubric map absent from newer scoped KSA records; reconcile/review uncovered originals, reuse proven overlap |
-| No unresolved Critical/High in claimed scope; three clean rounds | Not established; streak unchanged |
+| No unresolved Critical/High in claimed scope; three clean rounds | Not established. The three-rounds part was replaced on 2026-12-22 |
 | All seven stress-v2 profiles | Required by recorded 2026-09-01 user decision, now including `thread`. On the 2026-10-27 run memory, cpu, smp and process are QUALIFIED; thread, block and combined fail |
 | Strict security/platform policy | Outcome truth implemented; deferred prerequisites still block qualification |
 | ABI/device/mitigation matrix | Preserve supported/rejected/advisory and physical/full-isolation limits |

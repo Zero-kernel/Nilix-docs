@@ -8,6 +8,7 @@ implementations; a historical COMPLETE heading is not a current product claim.
 
 | Need | Document |
 | --- | --- |
+| Short-, medium-, and long-term direction & release gate | [Future roadmap (2026-12-22)](future-roadmap-2026-12-22.md) — direction, priorities, effort estimates, maintainer decisions and release conditions |
 | What the kernel can do and what is missing | [Roadmap](roadmap.md) — all 25 kernel libraries, component capabilities, Linux gaps, trust boundaries and release conditions |
 | How far the kernel is from Linux | [Linux gap analysis](linux-gap-analysis-2026-11-01.md) — syscall census, capacity limits, per-subsystem gaps and later milestones |
 | Priorities, dependencies and implementation handoff | [Current nextplan](next-phase-plan.md) — v16.14 of the September 13 rollover; both KSA and older open queues |
